@@ -60,8 +60,6 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
-
 The MokkiGo API is a part of a holiday village's management system. MokkiGo records the usage of the cottages. The recorded information includes the cottage, it's location, date of the visit, people visiting and their shopping list. MokkiGo API can also work as a individual application for private users, for example for a group of friends who want to maintain easy way to access old shopping lists and possibly iterate them for their next trips to their cottages.
 
 With the information MokkiGo provides, the holiday village's market can improve their selection, for example what are the most common items that visitors buy. Some certain holidays attract different age groups and the market gets an insight what to buy for that period of time. The owners of the cottages get also a better view of their userbase. With the whole management system the problematic visitors get caught and denying their access to the holiday village will be more easier.
@@ -93,8 +91,6 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
-
 This API allows you to track your vists to your cottage. Each visit has a cottage, time details, and participants. Each cottage has a location and a shopping list. Each shopping list consists of items. Each participant has name and age and sex.
 
 User can query different cottages and their shopping lists. Different visits can also be queried.
@@ -117,11 +113,9 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+1. A mobile app to keep track of the visits to the cottage. You can easily share the cottage's location to everyone and anyone can edit the shopping list.
 
-1. A mobile app to keep track of the visits to the cottage. You can easily share the cottage's location to everybody and everyone can edit the shopping
-
-2.
+2. Web service that collects all the details of the visits in your cottage(s). Then it summarizes the collected data, for example usage information, most commonly purchased items etc.
 
 ---
 
@@ -141,9 +135,10 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
+Finding a similar API is rather difficult in this case. We did not really find anything similar. Some rental services, like Airbnb, probably provides some sort of API to their partners. I imagine there is at least some sort of database query for the renters so they can more easily get information of visits in their rentals.
 
+[Shopping List Api](https://jsapi.apiary.io/apis/elgordo/reference/0/shoppinglist-item-manipulation/delete-a-shopping-list.html) is a CRUD REST api implemented in python with flask. The API has register and login functionalities. You can also create shopping lists and items, view shopping lists, edit them and delete them. For this reason it is CRUD api. (You can create, read, update and delete.)
 
-:pencil2: *Write your text here*
 
 ---
 
@@ -151,8 +146,5 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
-||||
+|All |Nuutti Räihä  | 3h|
+|All |Laura Punkeri | 3h|
