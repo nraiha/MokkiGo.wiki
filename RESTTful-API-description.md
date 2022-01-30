@@ -99,9 +99,8 @@ This API allows you to track your vists to your cottage. Each visit has a cottag
 
 User can query different cottages and their shopping lists. Different visits can also be queried.
 
-```
-Insert image here
-```
+![text][./res/relations.jpeg]
+
 ---
 
 ## API uses
@@ -120,7 +119,11 @@ Describe at least two clients or services that could use your Web API. You must 
 
 :pencil2: *Write your text here*
 
+1. A mobile app to keep track of the visits to the cottage. You can easily share the cottage's location to everybody and everyone can edit the shopping
 
+2.
+
+---
 
 ## Related work
 <details>
