@@ -95,6 +95,13 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+This API allows you to track your vists to your cottage. Each visit has a cottage, time details, and participants. Each cottage has a location and a shopping list. Each shopping list consists of items. Each participant has name and age and sex.
+
+User can query different cottages and their shopping lists. Different visits can also be queried.
+
+```
+Insert image here
+```
 ---
 
 ## API uses
