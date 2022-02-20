@@ -79,14 +79,42 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+# Visit
+|**Name**     | **Type**	  |**Restrictions**|**Description**                                |**Characteristics** | **Links**  |
+|:------:     |:-------:	  |:--------------:|:-------------:                                |:-----------------: |:--------:  |
+|id           |integer            |not null	   |database id	                                   |unique		|primary key |
+|time_start   |string (date-time) |not null        |start of the visit	                           |                    |            |
+|time_end     |string (date-time) |not nullable    |end of the visit	                           |                    |            |
+|mokki_name   |string		  |		   |string reference to mokki where visit occurred |                    |            |
+|participants |Participant[]	  |		   |table of participants objects	           |                    |Participant |
+
+# Mokki
+|**Name**    | **Type**|**Restrictions**|**Description**       |**Characteristics** | **Links** |
+|:------:    |:-------:|:--------------:|:-------------:       |:-----------------: |:--------: |
+|id          |int      |not null        |database id           |unique              |primary key|
+|name        |string   |not null        |name of the mokki     |unique              |           |
+|location    |string   |not null        |location of the mokki |                    |           |
+|shoppinglist|Item[]   |                |table of Item objects |                    |Item       |
+
+# Participant
+|**Name** | **Type**|**Restrictions**|**Description**         |**Characteristics** | **Links** |
+|:------: |:-------:|:--------------:|:-------------:         |:-----------------: |:--------: |
+|id       |int      |not null        |database id             |unique              |primary key|
+|name     |string   |not null        |name of the participant |                    |           |
+|allergies|string   |                |allergies of participant|                    |           |
+|visit_id |int      |                |visit id for asso. tbl  |unique              |foreign key|
+
+# Item
+|**Name** | **Type**|**Restrictions**|**Description**                                  |**Characteristics** | **Links**        |
+|:------: |:-------:|:--------------:|:-------------:                                  |:-----------------: |:--------:        |
+|id       |int      |not null        |database id                                      | unique             |primary key       |
+|name     |string   |not null        |name of the item                                 |                    |                  |
+|mokki    |Mokki    |                |mokki object                                     |                    |Mokki.shoppinglist|
+|mokki_id |int      |                |id of the mokki who has this item in shoppinglist|                    |foreign key       |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+![img](./res/db-diagram.jpg)
 
 ---
 
@@ -102,7 +130,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 <li>The ORM models and functions</li>
 <li>A <var>.sql dump</var> of a database or the <var>.db file</var> (if you are using SQlite). You must provide a populated database in order to test your models.</li>
 <li>The scripts used to generate your database (if any)</li>
-<li>If you are using python, the requirements.txt file.</li> 
+<li>If you are using python, the requirements.txt file.</li>
 
 <li>A README.md file containing:
 	<ul>
@@ -125,11 +153,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+## Resources allocation
+|**Task**            | **Student**  |**Estimated time**|
+|:------:            |:----------:  |:----------------:|
+|database tests + fix|Nuutti Räihä  | Xh               |
+|database models     |Laura Punkeri | Xh               |
