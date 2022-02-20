@@ -95,7 +95,7 @@ This API allows you to track your vists to your cottage. Each visit has a cottag
 
 User can query different cottages and their shopping lists. Different visits can also be queried.
 
-![text](./res/relations.jpeg)
+![text](./res/relations.jpg)
 
 ---
 
