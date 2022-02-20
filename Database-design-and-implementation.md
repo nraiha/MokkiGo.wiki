@@ -80,6 +80,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 :pencil2: *The table can have the following structure*
 
 # Visit
+
+Visit database represents the actual visit in the cottage. What cottage was visited and who visited it.
+The database contains the information about the cottage and the participants who participated at the visit, and the start and the end date of the visit.
+
 |**Name**     | **Type**	  |**Restrictions**|**Description**                                |**Characteristics** | **Links**  |
 |:------:     |:-------:	  |:--------------:|:-------------:                                |:-----------------: |:--------:  |
 |id           |integer            |not null	   |database id	                                   |unique		|primary key |
@@ -89,6 +93,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |participants |Participant[]	  |		   |table of participants objects	           |                    |Participant |
 
 # Mokki
+
+Mokki database represents the cottage, where the visit occurred.
+The database contains the shopping list for the cottage, also the location and the name for the cottage.
+
 |**Name**    | **Type**|**Restrictions**|**Description**       |**Characteristics** | **Links** |
 |:------:    |:-------:|:--------------:|:-------------:       |:-----------------: |:--------: |
 |id          |int      |not null        |database id           |unique              |primary key|
@@ -97,6 +105,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |shoppinglist|Item[]   |                |table of Item objects |                    |Item       |
 
 # Participant
+
+Participant database represents actual human.
+The database contains following information: name and allergies.
 |**Name** | **Type**|**Restrictions**|**Description**         |**Characteristics** | **Links** |
 |:------: |:-------:|:--------------:|:-------------:         |:-----------------: |:--------: |
 |id       |int      |not null        |database id             |unique              |primary key|
@@ -105,12 +116,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |visit_id |int      |                |visit id for asso. tbl  |unique              |foreign key|
 
 # Item
+
+Item database represents items to be added to the shopping list.
+The database contains the name for the item, mokki object (which shopping list it will be added) and amount of the items needed.
+
 |**Name** | **Type**|**Restrictions**|**Description**                                  |**Characteristics** | **Links**        |
 |:------: |:-------:|:--------------:|:-------------:                                  |:-----------------: |:--------:        |
 |id       |int      |not null        |database id                                      | unique             |primary key       |
 |name     |string   |not null        |name of the item                                 |                    |                  |
 |mokki    |Mokki    |                |mokki object                                     |                    |Mokki.shoppinglist|
 |mokki_id |int      |                |id of the mokki who has this item in shoppinglist|                    |foreign key       |
+|amount   |string   |not null        |how many items are needed                        |                    |                  |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
