@@ -84,7 +84,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------:     |:-------:	  |:--------------:|:-------------:                                |:-----------------: |:--------:  |
 |id           |integer            |not null	   |database id	                                   |unique		|primary key |
 |time_start   |string (date-time) |not null        |start of the visit	                           |                    |            |
-|time_end     |string (date-time) |not nullable    |end of the visit	                           |                    |            |
+|time_end     |string (date-time) |not null        |end of the visit	                           |                    |            |
 |mokki_name   |string		  |		   |string reference to mokki where visit occurred |                    |            |
 |participants |Participant[]	  |		   |table of participants objects	           |                    |Participant |
 
