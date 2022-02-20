@@ -82,7 +82,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 # Visit
 
 Visit database represents the actual visit in the cottage. What cottage was visited and who visited it.
-The database contains the information about the cottage and the participants who participated at the visit, and the start and the end date of the visit.
+The database contains the information about the cottage and the participants who participated at the visit, and the start and the end date of the visit, and what was the name of the visit..
 
 |**Name**     | **Type**	  |**Restrictions**|**Description**                                |**Characteristics** | **Links**  |
 |:------:     |:-------:	  |:--------------:|:-------------:                                |:-----------------: |:--------:  |
@@ -91,6 +91,7 @@ The database contains the information about the cottage and the participants who
 |time_end     |string (date-time) |not null        |end of the visit	                           |                    |            |
 |mokki_name   |string		  |		   |string reference to mokki where visit occurred |                    |            |
 |participants |Participant[]	  |		   |table of participants objects	           |                    |Participant |
+|visit_name   |string             |not null        |Name of the visit                              |unique              |            |
 
 # Mokki
 
