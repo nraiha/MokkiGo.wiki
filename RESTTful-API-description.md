@@ -60,9 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-The MokkiGo API is a part of a holiday village's management system. MokkiGo records the usage of the cottages. The recorded information includes the cottage, it's location, date of the visit, people visiting and their shopping list. MokkiGo API can also work as a individual application for private users, for example for a group of friends who want to maintain easy way to access old shopping lists and possibly iterate them for their next trips to their cottages.
+The MokkiGo API enables you to track the usage of your summer cottages. MokkiGo records the usage of the cottages. The recorded information includes the cottage, it's location, date of the visit, people visiting and itmes of the cottage. MokkiGo API can also work as a individual application for private users, for example for a group of friends who want to maintain easy way to access items of the cottage and possibly iterate them for their next trips to their cottages.
 
-With the information MokkiGo provides, the holiday village's market can improve their selection, for example what are the most common items that visitors buy. Some certain holidays attract different age groups and the market gets an insight what to buy for that period of time. The owners of the cottages get also a better view of their userbase. With the whole management system the problematic visitors get caught and denying their access to the holiday village will be more easier.
+With the information MokkiGo provides, users can improve and streamline their shopping trips when going to the cottage. The owners of the cottages get also a better view of their userbase. Even the problematic visitors be used tracked with the help of the records of the visits.
 
 ---
 
@@ -91,9 +91,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-This API allows you to track your vists to your cottage. Each visit has a cottage, time details, and participants. Each cottage has a location and a shopping list. Each shopping list consists of items. Each participant has name and age and sex.
+This API allows you to track your vists to your cottage. Each visit has a cottage, time details, and participants. Each cottage has a location and a itmes. Each shopping list consists of items. Each participant has name and allergies.
 
-User can query different cottages and their shopping lists. Different visits can also be queried.
+User can query different cottages and their items. Different visits can also be queried.
 
 ![img](./res/relations.jpg)
 
@@ -113,9 +113,9 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-1. A mobile app to keep track of the visits to the cottage. You can easily share the cottage's location to everyone and anyone can edit the shopping list.
+1. A mobile app to keep track of the visits to the cottage. You can easily share the cottage's location to everyone and anyone can edit the items of it.
 
-2. Web service that collects all the details of the visits in your cottage(s). Then it summarizes the collected data, for example usage information, most commonly purchased items etc.
+2. Web service that collects all the details of the visits in your cottage(s). Then it summarizes the collected data, for example usage information, most updated items etc.
 
 ---
 
