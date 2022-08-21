@@ -10,7 +10,7 @@
 </summary>
 
 <bloquote>
-In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
+In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4.
 
 </strong>
 <h3>CHAPTER GOALS</h3>
@@ -73,8 +73,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+The client is TUI client made with curses. It is easy and flexible to use. The menu can be navigated with arrows, hjkl and numbers. Q to exit menus and ^C to exit input menus. The client supports adding, deleting, editing and viewing all resources from the MokkiGo API. The client also automatically appends the datetime format's ending (to date start: T12:00:00+00:00, to date end: T13:00:00+00:00) if it is not given in the input. This is due to preserve the sanity of the developers.
 
-:pencil2: *Write here your text*
+![img](./res/case_diagram.jpg)
 
 ---
 
@@ -95,7 +96,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![img](./res/client_layout.jpg)
 
 ---
 
@@ -115,7 +116,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![img](./res/client_workflow.jpg)
 
 ## Client implementation
 
@@ -148,7 +149,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![Alt Text](./res/client.gif)
 
 ---
 
@@ -164,7 +165,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 </summary>
 
 <bloquote>
-You must provide a description of the service. You must clarify which are the goals of the service and how it interacts with your API (and possibly the client). The service can be autonomous entity that does some automated work on the API (data cleaning, calculating composites etc.), or it can be commanded from the client interface to perform heavier tasks that would clog the API server itself (statistics generation, recommendation algorithms etc.). 
+You must provide a description of the service. You must clarify which are the goals of the service and how it interacts with your API (and possibly the client). The service can be autonomous entity that does some automated work on the API (data cleaning, calculating composites etc.), or it can be commanded from the client interface to perform heavier tasks that would clog the API server itself (statistics generation, recommendation algorithms etc.).
 
 </bloquote>
 
@@ -200,8 +201,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
