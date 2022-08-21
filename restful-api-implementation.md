@@ -54,10 +54,16 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|  Resource name       | Resource url                             | Resource description          | Supported Methods    | Implemented      |
+|:-------------------: |:----------------------------------------:|:-----------------------------:|:--------------------:|:----------------:|
+|MokkiCollection       | /mokkis/                                 | Resource for all mokkis       | GET, POST            | GET, POST        |
+|MokkiItem             | /mokkis/<mokki:mokki>/                   | Resource for a mokki          | GET, PUT, DELETE     | GET, PUT, DELETE |
+|VisitCollection       | /visits/                                 | Resource for all visits       | GET, POST            | GET, POST        |
+|VisitItem             | /visits/<visit:visit>/                   | Resource for a visit          | GET, PUT, DELETE     | GET, PUT, DELETE |
+|ParticipantCollection | /participants/                           | Resource for all participants | GET, POST            | GET, POST        |
+|ParticipantItem       | /participant/<participant:participant>/  | Resource for a participant    | GET, PUT, DELETE     | GET, PUT, DELETE |
+|ItemCollection        | /mokkis/<mokki:mokki>/items/             | Resource for items in mokki   | GET, POST            | GET, POST        |
+|ItemItem              | /mokkis/<mokki:mokki>/items/<item:item>/ | Resource for a item in mokki  | GET, PUT, DELETE     | GET, PUT, DELETE |
 
 ---
 
@@ -149,7 +155,14 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+There are eight resources in the MokkiGo API: MokkiCollection, MokkiItem, VisitCollection, VisitItem, ParticipantCollection, ParticipantItem, ItemCollection and ItemItem.
+Each resource is accessible with it's own URI, so the API follows addressability principle.
+
+MokkiGo API has uniform interface as it uses HTTP interface methods for their designed purposes. With GET, information about a resource is obtained. PUT edits the resource, POST adds a new resource and DELETE removes a resource. 
+
+MokkiGo API handles requests in isolation and is a stateless. Methods always return the same data.
+
+MokkiGo API follows the connectedness principle. Resource representations contains link to other resources, and there are no "dead ends" in the API state diagram. Links also include the relation between resources.
 
 ---
 
@@ -178,7 +191,10 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+URL converters are used for the resources. Converter is able to convert to url and to python. Each resource uses converter due to the consistency,
+This enables easier implementation of the resources as resources will have the corresponding instances right from the start. Also when getting URL of created resources, model instance can be passed as the keyword argument and it's name will be used in the URI.
+
+Converters create overhead but the API does not have long URIs and there are no lots of intermediate steps.
 
 ---
 
@@ -195,7 +211,10 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Schema validation is used. Schemas are written to the model class as static methods in order to be able to validate POST requests.
+
+Keys that are not nullable are required for a valid schema. When datetime is used in the visit, valid datetime format is required. draft7_format_checker is used to validate the datetime format.
+
 
 ---
 
@@ -212,7 +231,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+No caching used
 
 ---
 
@@ -229,7 +248,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+No authentication used
 
 ---
 
