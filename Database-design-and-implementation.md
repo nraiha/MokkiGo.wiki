@@ -96,14 +96,14 @@ The database contains the information about the cottage and the participants who
 # Mokki
 
 Mokki database represents the cottage, where the visit occurred.
-The database contains the shopping list for the cottage, also the location and the name for the cottage.
+The database contains the items list for the cottage, also the location and the name for the cottage.
 
 |**Name**    | **Type**|**Restrictions**|**Description**       |**Characteristics** | **Links** |
 |:------:    |:-------:|:--------------:|:-------------:       |:-----------------: |:--------: |
 |id          |int      |not null        |database id           |unique              |primary key|
 |name        |string   |not null        |name of the mokki     |unique              |           |
 |location    |string   |not null        |location of the mokki |                    |           |
-|shoppinglist|Item[]   |                |table of Item objects |                    |Item       |
+|items|Item[]   |                |table of Item objects |                    |Item       |
 
 # Participant
 
@@ -118,15 +118,15 @@ The database contains following information: name and allergies.
 
 # Item
 
-Item database represents items to be added to the shopping list.
-The database contains the name for the item, mokki object (which shopping list it will be added) and amount of the items needed.
+Item database represents item to be added to the items list.
+The database contains the name for the item, mokki object (which items list it will be added) and amount of the items needed.
 
 |**Name** | **Type**|**Restrictions**|**Description**                                  |**Characteristics** | **Links**        |
 |:------: |:-------:|:--------------:|:-------------:                                  |:-----------------: |:--------:        |
 |id       |int      |not null        |database id                                      | unique             |primary key       |
 |name     |string   |not null        |name of the item                                 |                    |                  |
-|mokki    |Mokki    |                |mokki object                                     |                    |Mokki.shoppinglist|
-|mokki_id |int      |                |id of the mokki who has this item in shoppinglist|                    |foreign key       |
+|mokki    |Mokki    |                |mokki object                                     |                    |Mokki.items|
+|mokki_id |int      |                |id of the mokki who has this item in items list|                    |foreign key       |
 |amount   |string   |not null        |how many items are needed                        |                    |                  |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
