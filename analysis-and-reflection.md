@@ -74,9 +74,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+API's Items can have some corner cases with the converter. That should be refined. Also the API is rather barebones, there are not a lot of variety in filtering the data. For example, a functionality to find all the participant's visits could be added.
 
-
-:pencil2: *Write here your text*
+Client is also barebone implementation. It could be tested a lot more to find cases where it crashes from user input or server's responds, due to KeyErrors etc. Error messages could be added in order to be more useful. Also the client could be configured in a more sophisticated way than editing the python file.
 
 
 
@@ -113,9 +113,10 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+We would discuss the usage of the API better. We would write use cases and make it clear how people should use it.
+Some problems we had was the unclear idea what the API should do. In other words, we did not have very good project ideas and just came up with something. This sometimes caused some inconsistency and trouble when implementing the project work.
 
-
-:pencil2: *Write here your text*
+From the technical point of view, database could be refined a bit more in the start. And unit testing could be implemented while creating the database and resources, not after everything was done. The strict use of the deadlines could have made the project more easier and the phases of the project more clear.
 
 
 
@@ -152,9 +153,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-
-
-:pencil2: *Write here your text*
+The most difficult part was creating the database right. More testing earlier would have helped as the faults were seen when the resources were implemented. Once creating few of the resources, rest was almost copy pasting. We also had a lot of time periods where we did not do the project at all, since we were too busy with the work, thesis, other courses or just lazy. So the priority was not too high and it should have been done right when we started the course.
 
 
 
@@ -192,14 +191,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+We have faced the difficulties mentioned in the previous section few times, as we have not gotten around to finish the project work. Because of that, we have read the course material few times and it has improved a lot! Swagger was a huge upgrade from the Apiary and converters and serializing was useful. The structure was this time much better than earlier, too.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
