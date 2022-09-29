@@ -78,6 +78,8 @@ API's Items can have some corner cases with the converter. That should be refine
 
 Client is also barebone implementation. It could be tested a lot more to find cases where it crashes from user input or server's responds, due to KeyErrors etc. Error messages could be added in order to be more useful. Also the client could be configured in a more sophisticated way than editing the python file.
 
+The hypermedia connectedness is not achieved 100%, as we kind of forgot the items resource. Entries in the MokkiCollection should give the control to find all the items and to add items.
+
 
 
 ## Lessons learnt

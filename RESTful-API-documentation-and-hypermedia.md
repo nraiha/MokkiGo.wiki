@@ -99,6 +99,8 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
+http://localhost:5000/apidocs/
+
 
 ---
 
@@ -116,7 +118,49 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>Write your description here</strong>
+
+The API uses Mason as a hypermedia format. Custom link relations are used.
+
+mokkigo is used as the namespace. Each resource (participant, visit, mokki and item) has a custom link relation for add, edit and delete. Custom link relations are used for achieving connected in the API.
+
+When browsing items in the collections, they all controls to add and delete an item. They also have control to self and to the collection where the item is.
+
+When browsing collections, they have controls to self and to add a item to the collection. Also relation to the item entry is included in the list of collection's entries.
+
+
+All the custom relations listed:
+
+mokkigo:participants-all
+
+mokkigo:add-participant
+
+mokkigo-delete-participant
+
+mokkigo-edit-participant
+
+mokkigo:visits-all
+
+mokkigo:add-visit
+
+mokkigo:delete-visit
+
+mokkigo:edit-visit
+
+mokkigo:mokkis-all
+
+mokkigo:add-mokki
+
+mokkigo:delete-mokki
+
+mokkigo:edit-mokki
+
+mokkigo:add-item
+
+mokkigo:delete-item
+
+mokkigo:edit-item
+
+
 
 
 ---
