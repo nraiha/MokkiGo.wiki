@@ -99,6 +99,8 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
+Note you must run the server to access the API documentation
+
 http://localhost:5000/apidocs/
 
 
